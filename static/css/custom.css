@@ -8,3 +8,11 @@
   width: 100% !important;
   padding-right: 0 !important;
 }
+
+/* ----------------------------------------------------
+   Buttons in Inhaltsseiten: Tachyons setzt für `.nested-links a`
+   eine blaue Linkfarbe, die `.white` überstimmt (blau auf blau).
+------------------------------------------------------- */
+.nested-links a.white {
+  color: #fff;
+}
