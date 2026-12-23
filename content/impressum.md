@@ -2,6 +2,7 @@
 title: "Impressum"
 date: 2023-10-27T12:00:00+01:00
 draft: false
+featured_image: "/images/impressum.jpg"
 ---
 
 ## Angaben gemäß § 5 TMG
@@ -56,3 +57,4 @@ Die verwendeten Bilder stammen von der [Nordschule](https://nordschule-neureut.d
 *   Über uns: (Nordschule)
 *   Kontakt: [Firmbee.com](https://unsplash.com/photos/SpVHcbuKi6E) (Unsplash)
 *   Aktuelles: (Nordschule)
+*   Impressum: [Clay Banks](https://unsplash.com/photos/open-notebook-with-pen-and-pencils-on-desk-n9AaeihA9HI) (Unsplash)

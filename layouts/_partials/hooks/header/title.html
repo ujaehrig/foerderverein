@@ -1,0 +1,20 @@
+{{- /*
+  Header component: the page title, or the site title if the page has none.
+
+  Replaces the theme's title hook so that list pages and the home page use
+  the same font size as single pages. The theme renders their title much
+  larger, which makes their header image taller.
+  The `site` variant (list pages) renders an `h1`. The `page` variant (single
+  pages) renders a `div`, because the article itself contains the `h1`.
+*/ -}}
+{{- $page := .page -}}
+{{- $title := $page.Title | compare.Default $page.Site.Title -}}
+{{- $default := compare.Conditional (compare.Ne .featured_image "") "white-90" "light-silver" -}}
+{{- $color := partials.Include "func/header/GetTextColor.html" (collections.Dictionary "page" $page "featured_image" .featured_image "default" $default) -}}
+{{- if compare.Eq .variant "page" -}}
+  <div class="f2 f1-l fw2 {{ $color }} mb0 lh-title">{{ $title }}</div>
+{{- else -}}
+  <h1 class="f2 f1-l fw2 {{ $color }} mb0 lh-title">
+    {{ $title }}
+  </h1>
+{{- end -}}

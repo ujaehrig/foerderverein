@@ -25,3 +25,7 @@ theme = 'ananke'
       [markup.goldmark]
         [markup.goldmark.renderer]
           unsafe = true
+
+[params]
+  # Gleiche Höhe des Titelbilds auf allen Seiten (Theme-Standard: pv4/pv6-l bei Listen, pv6 bei Einzelseiten)
+  header_section_class = "tc-l pv6 ph3 ph4-ns"
