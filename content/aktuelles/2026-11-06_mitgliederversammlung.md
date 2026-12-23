@@ -23,7 +23,10 @@ Wir sehen folgende Themen vor und freuen uns über weitere Punkte, die Sie uns a
   <li><strong>TOP 6</strong> Verschiedenes</li>
 </ul>
 
-Die Mitgliederversammlung findet am **18. November 2026 ab 18.30 Uhr** in der Nordschule in Karlsruhe-Neureut (Friedhofstraße 1) statt. Damit wir besser planen können, freuen wir uns, wenn Sie sich vorab [hier anmelden](https://www.die-foerderer.net/rsvp).
+Die Mitgliederversammlung findet am **18. November 2026 ab 18.30 Uhr** in der Nordschule in Karlsruhe-Neureut (Friedhofstraße 1) statt.
+{{</* zeitraum von="2026-11-01T00:00:00+01:00" bis="2026-11-18T18:30:00+01:00" */>}}
+Damit wir besser planen können, freuen wir uns, wenn Sie sich vorab [hier anmelden](https://www.die-foerderer.net/rsvp).
+{{</* /zeitraum */>}}
 
 Wie immer laden wir Sie an dieser Stelle herzlich ein, sich zu melden, wenn Sie Interesse haben, an den Veranstaltungen des Fördervereins mitzuwirken oder gar den Vorstand zu verstärken.
 

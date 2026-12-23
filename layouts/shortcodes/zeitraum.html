@@ -1,0 +1,6 @@
+{{- $von := .Get "von" | time.AsTime -}}
+{{- $bis := .Get "bis" | time.AsTime -}}
+{{- $jetzt := now -}}
+{{- if and (ge $jetzt.Unix $von.Unix) (le $jetzt.Unix $bis.Unix) -}}
+{{ .Inner | .Page.RenderString }}
+{{- end -}}
