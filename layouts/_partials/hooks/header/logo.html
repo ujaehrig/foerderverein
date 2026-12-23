@@ -1,0 +1,8 @@
+{{- /*
+  Header component: site logo linked to the home page.
+  Replaces the theme's logo hook, because the logo is a fixed 100px high image.
+*/ -}}
+{{- $site := .page.Site -}}
+<a href="{{ $site.Home.RelPermalink }}" class="ananke-nav-brand {{ .classes.brand }}">
+  <img src="{{ "images/logo.png" | relURL }}" style="height: 100px; width: auto;" alt="{{ $site.Title }}" />
+</a>
